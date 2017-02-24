@@ -1,6 +1,6 @@
-FabROV Wiki
+**FabROV Wiki**
 
-Список оборудования подводного телеуправляемого аппарата FabROV:
+**Список оборудования подводного телеуправляемого аппарата FabROV:**
 
 1. [Raspberry PI 3 Model B] (https://www.raspberrypi.org) - 1 шт. Захват видеоизображения, связь с землей, управление полетным контроллером.
 2. [Pixhawk PX4] (http://pixhawk.org/modules/pixhawk) - 1шт. Полетный контроллер с акселерометром, компасом, гироскопом.
@@ -11,15 +11,17 @@ FabROV Wiki
 7. Ноутбук с Ethernet портом.
 8. [Xiaomi Gamepad] (http://4pda.ru/forum/index.php?showtopic=696050) - Джойстик для управления подводным аппаратом.
 
-Схема работы аппарата:
+**Схема работы аппарата:**
+
 **тут схема**
 
-Схема установки двигателей в аппарате:
+**Схема установки двигателей в аппарате:**
 
 ![Схема]
 (http://ardusub.com/images/simplerov-4.png)
 
-ПО для управления аппаратом:
+**ПО для управления аппаратом:**
+
 [QGroundControl] (http://qgroundcontrol.com/downloads/)
 
 [Mission Planner] (http://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-latest.msi)
