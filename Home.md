@@ -15,7 +15,7 @@ FabROV Wiki
 **вставить картинку**
 
 Схема установки двигателей в аппарате:
-(http://ardusub.com/images/simplerov-4.png)
+![Схема](http://ardusub.com/images/simplerov-4.png)
 
 ПО для управления аппаратом:
 [QGroundControl] (http://qgroundcontrol.com/downloads/)
