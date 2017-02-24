@@ -23,8 +23,6 @@
 ![Схема]
 (http://ardusub.com/images/simplerov-4.png)
 
-
-
 **ПО для управления аппаратом:**
 
 [QGroundControl] (http://qgroundcontrol.com/downloads/)
@@ -32,5 +30,11 @@
 [Mission Planner] (http://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-latest.msi)
 
 
+
+**Модели корпуса аппарата**
+
+**Список материалов корпуса**
+
+**Инструменты для постройки**
 
 
