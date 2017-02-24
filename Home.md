@@ -12,13 +12,16 @@ FabROV Wiki
 8. [Xiaomi Gamepad] (http://4pda.ru/forum/index.php?showtopic=696050) - Джойстик для управления подводным аппаратом.
 
 Схема работы аппарата:
-**вставить картинку**
+**тут схема**
 
 Схема установки двигателей в аппарате:
-![Схема](http://ardusub.com/images/simplerov-4.png)
+
+![Схема]
+(http://ardusub.com/images/simplerov-4.png)
 
 ПО для управления аппаратом:
 [QGroundControl] (http://qgroundcontrol.com/downloads/)
+
 [Mission Planner] (http://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-latest.msi)
 
 
