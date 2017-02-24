@@ -14,5 +14,13 @@ FabROV Wiki
 Схема работы аппарата:
 **вставить картинку**
 
+Схема установки двигателей в аппарате:
+(http://ardusub.com/images/simplerov-4.png)
+
+ПО для управления аппаратом:
+[QGroundControl] (http://qgroundcontrol.com/downloads/)
+[Mission Planner] (http://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-latest.msi)
+
+
 
 
